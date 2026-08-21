@@ -9,6 +9,8 @@ from app.core.redis import init_redis, close_redis
 from app.api.v1.auth import router as auth_router
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Startup: Initialize Redis connection pool
